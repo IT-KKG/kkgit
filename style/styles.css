@@ -241,7 +241,7 @@ a:focus-visible {
 
 /* Fargen på kanten og tallet til hver flis */
 .t1, .t4 { --accent: var(--blue-light); --accent-num: var(--blue-light); }
-.t2      { --accent: var(--yellow);     --accent-num: var(--rust); }
+.t2, .t5 { --accent: var(--yellow);     --accent-num: var(--rust); }
 .t3      { --accent: var(--red);        --accent-num: var(--red); }
 
 .tile-top {
